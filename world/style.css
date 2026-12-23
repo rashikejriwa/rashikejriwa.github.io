@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+#night{position:fixed;z-index:4;top:4.7%;right:4.2%;display:flex;align-items:center;gap:.85em;text-transform:uppercase;letter-spacing:.045em;min-height:40px;margin-top:-10px}
+.track{width:36px;height:20px;border:1px solid;border-radius:20px;display:flex;align-items:center;padding:3px}
+.track::before{content:"";width:12px;height:12px;border-radius:50%;background:currentColor}
+body.night{background:#060911;color:white;color-scheme:dark}
+.night .track::before{transform:translateX(16px);background:#ffda8a}
+.night aside,.night #trees{background:#060911ed}
+.night i{color:#b0b8cf}
+.night #tip{background:#f9f4e9;color:#151423}
+@media(prefers-reduced-motion:no-preference){.track::before{transition:transform .2s}}
+body{margin:0;color:#191814;background:white;overflow:hidden;font:500 clamp(11px,.84vw,16px)/1.55 'SFMono-Regular',Menlo,Consolas,monospace}canvas{position:absolute;inset:0;touch-action:manipulation}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:left}
+button:hover,button:focus-visible{text-decoration:underline;text-underline-offset:4px}
+header,nav button,#list,aside,#tip{position:absolute}
+header{top:4.7%;left:4.2%;font-size:1.15em}header button,nav button{font-weight:500;text-transform:uppercase;letter-spacing:.035em}
+#list{left:20.5%;top:25.7%;font-weight:600;font-size:.96em}nav button{font-size:1.08em}strong{display:block;margin-bottom:.65em}#list button{display:block}i{font-weight:400;font-style:normal;color:#888;margin-right:1em}
+nav button{white-space:nowrap}nav span{display:block;text-transform:none;letter-spacing:0;font-size:.9em;font-weight:600}
+aside{left:5%;top:32%;width:25%;background:#ffffffed;padding:1.3em}
+h1{font:500 clamp(26px,2.7vw,54px)/1.05 Arial;letter-spacing:-.045em;margin:24px 0 14px}
+p{font:400 clamp(14px,1vw,19px)/1.55 Arial}
+#links button{display:block;padding:5px 0}#tip{pointer-events:none;background:#20201e;color:white;padding:6px 10px}
+body.focus header,body.focus nav,body.focus #list{display:none}
+@media(max-aspect-ratio:1/1){
+header{top:4%;left:6%}#list{top:15%;left:12%}nav{position:absolute;left:6%;right:6%;bottom:7%;display:flex;flex-wrap:wrap;column-gap:20px}
+nav button{position:static;padding:7px 0}nav span{display:none}aside{top:auto;bottom:2%;left:5%;width:86%;max-height:39%;overflow:auto}h1{margin:9px 0}p{margin:8px 0}#links button{display:inline-block;margin-right:12px}}
+@media(max-aspect-ratio:1/1) and (max-width:520px){
+ nav{justify-content:space-between;column-gap:4px}
+ nav button{font-size:clamp(9px,2.67vw,12px);padding:14px 0}
+}
+@media(max-aspect-ratio:1/1){
+ body.focus canvas{mask-image:linear-gradient(to bottom,black 58%,transparent 74%)}
+ body.focus aside{background:white}
+}
+
+body.loading > :not(#loadingStatus){visibility:hidden}
+#loadingStatus{position:absolute;top:4.7%;left:4.2%;letter-spacing:.035em}
+.focus #night{padding:0 12px;margin-right:-12px;background:#fffffff2;border-radius:24px}
+.focus.night #night{background:#060911f2}

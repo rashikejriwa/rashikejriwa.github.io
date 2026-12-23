@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ellicott City · Garden studies</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:4vh 4vw;color:#201e18;background:white;font:13px/1.55 'SFMono-Regular',Menlo,monospace}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{font-size:12px;letter-spacing:.06em}
+button,a{background:none;color:inherit;font:inherit;border:0;text-decoration:none;cursor:pointer;padding:5px 0;border-bottom:1px solid #ddd}
+button:hover,a:hover,button[aria-pressed=true]{border-color:#222}
+main{display:flex;align-items:center;justify-content:center;min-height:76vh;gap:2vw}
+article{flex:1;max-width:min(900px,85vh);min-width:0}
+canvas{width:100%;display:block;aspect-ratio:10/7;cursor:zoom-in;background:radial-gradient(ellipse 42% 8% at 49% 77%,#d9cbb6aa,transparent)}
+h2{font-size:15px;font-weight:500;margin:1.5em 0 .6em}
+b{font-size:12px;color:#877e6e;margin-right:1em;font-weight:400}
+p{font:15px/1.5 system-ui;color:#625e53;max-width:38ch;margin:0;height:4.6em}
+footer{color:#605e56;font-size:12px}
+.focus canvas{cursor:zoom-out}
+.focus article{width:75vw}
+.focus p{max-width:none;height:auto}
+@media(max-width:760px){main{flex-direction:column;margin:6vh 0}article,.focus article{width:100%}header,footer{flex-wrap:wrap}p{height:auto}article{margin-bottom:3em}}
+</style>
+<header>RASHI KEJRIWAL &nbsp; / &nbsp; ELLICOTT CITY<nav><button id="pair">Compare B + D</button><button id="compare" hidden>Show all</button><button id="play">Pause motion</button></nav></header>
+<main>
+<article><canvas></canvas><h2><b>A</b>Soft crowns</h2><p>Cloudlike clusters and six blush buds. A slow sway at the treetops, with an occasional nod from one bud.</p></article>
+<article><canvas></canvas><h2><b>B</b>Layered branches</h2><p>Wide, overlapping branches and nine tulip buds. The tips lift gently, then settle.</p></article>
+<article><canvas></canvas><h2><b>C</b>Broad leaves</h2><p>Small groups of broad leaves and six open pink flowers. The leaves stir in short, quiet bursts.</p></article>
+<article><canvas></canvas><h2><b>D</b>Round canopy</h2><p>One smooth crown on each trunk, with the same nine tulip buds as B. The whole crown rocks gently.</p></article>
+</main>
+<footer><span>Choose a tree for a closer look &nbsp; · &nbsp; A / B / C / D &nbsp; · &nbsp; Esc to compare</span><a href="./">Back to portfolio ↗</a></footer>
+<script src="three.min.js"></script><script src="ellicott-data.js"></script><script src="garden/study.js?v=4"></script>
+<script src="garden/0.js"></script><script src="garden/1.js"></script><script src="garden/2.js"></script><script src="garden/3.js"></script>
+</html>
